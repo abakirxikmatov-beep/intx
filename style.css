@@ -1,0 +1,36 @@
+.mavzu{
+   background-color: aqua;
+    color: blue;
+   font-size: 40px;
+    border-radius: 40px;
+    text-align: center;
+border: 2px red solid;
+
+
+}
+
+.qavat1{
+    color: brown;
+    font-size: 30px;
+}
+
+.qavat2{
+    color:green;
+    font-size: 40px;
+}
+
+.qavat3{
+    color: green;
+    background-color: yellow;
+    font-size: 30px;
+    text-align: center;
+}
+
+.qavat4{
+    width: 1500px;
+    height: 80px;
+}
+
+.qavat5{
+    
+}
